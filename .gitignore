@@ -5,3 +5,5 @@ __pycache__/
 *.pyc
 .DS_Store
 wikiart-image-dataset/
+AGENTS.md
+/plan

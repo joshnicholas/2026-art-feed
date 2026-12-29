@@ -30,10 +30,13 @@ jobs:
       - name: Generate feed
         run: python generate_feed.py
 
+      - name: Generate Wikipedia artist feed
+        run: python generate_wikipedia_feed.py
+
       - name: Commit and push feed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add feeds/
+          git add feeds/ input/wikipedia_artists_seen.csv
           git diff --cached --quiet || git commit -m "chore: update daily art feed"
           git push
