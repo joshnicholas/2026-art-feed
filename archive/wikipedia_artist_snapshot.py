@@ -15,7 +15,7 @@ DRAUGHTSPERSON_QID = 'Q15296811'  # draughtsperson/drawer (occupation)
 # (tens of thousands of modern pop-culture artists), which would swamp the
 # fine-art feel of the rest of this feed.
 
-MIN_ARTICLE_LENGTH_BYTES = 2000  # wikitext length below this is treated as a stub
+MIN_ARTICLE_LENGTH_BYTES = 4000  # wikitext length below this is treated as a stub
 
 OUTPUT_PATH = Path('input/wikipedia_artists.parquet')
 
